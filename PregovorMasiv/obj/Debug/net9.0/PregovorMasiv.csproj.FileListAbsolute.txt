@@ -1,0 +1,14 @@
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\bin\Debug\net9.0\PregovorMasiv.exe
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\bin\Debug\net9.0\PregovorMasiv.deps.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\bin\Debug\net9.0\PregovorMasiv.runtimeconfig.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\bin\Debug\net9.0\PregovorMasiv.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\bin\Debug\net9.0\PregovorMasiv.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.AssemblyInfoInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.AssemblyInfo.cs
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.csproj.CoreCompileInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\refint\PregovorMasiv.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\PregovorMasiv.genruntimeconfig.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\PregovorMasiv\obj\Debug\net9.0\ref\PregovorMasiv.dll

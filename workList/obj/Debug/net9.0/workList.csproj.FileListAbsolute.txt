@@ -1,0 +1,14 @@
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\bin\Debug\net9.0\workList.exe
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\bin\Debug\net9.0\workList.deps.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\bin\Debug\net9.0\workList.runtimeconfig.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\bin\Debug\net9.0\workList.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\bin\Debug\net9.0\workList.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.AssemblyInfoInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.AssemblyInfo.cs
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.csproj.CoreCompileInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\refint\workList.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\workList.genruntimeconfig.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\workList\obj\Debug\net9.0\ref\workList.dll

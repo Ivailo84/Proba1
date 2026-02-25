@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C69528-DDBA-4718-8AE8-41F25D40A387}|MaxCount\\MaxCount.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\maxcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C69528-DDBA-4718-8AE8-41F25D40A387}|MaxCount\\MaxCount.csproj|solutionrelative:maxcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{127A2569-2469-4E67-BC80-ECD9165408CF}|InputOutput\\InputOutput.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\inputoutput\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{127A2569-2469-4E67-BC80-ECD9165408CF}|InputOutput\\InputOutput.csproj|solutionrelative:inputoutput\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9DA621-EE4E-4D0B-BD65-6330CDD004D1}|Remove\\Remove.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\remove\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9DA621-EE4E-4D0B-BD65-6330CDD004D1}|Remove\\Remove.csproj|solutionrelative:remove\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D3BE33-ED00-42A6-8D02-DB2B7359E107}|PregovorSpisaci\\PregovorSpisaci.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\pregovorspisaci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D3BE33-ED00-42A6-8D02-DB2B7359E107}|PregovorSpisaci\\PregovorSpisaci.csproj|solutionrelative:pregovorspisaci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614CFAAA-E7D2-4E5F-9172-4267CEAB1AA0}|workList\\workList.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\worklist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614CFAAA-E7D2-4E5F-9172-4267CEAB1AA0}|workList\\workList.csproj|solutionrelative:worklist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BAE5989-410E-487C-9A80-787541AE76C4}|PregovorMasiv\\PregovorMasiv.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\pregovormasiv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BAE5989-410E-487C-9A80-787541AE76C4}|PregovorMasiv\\PregovorMasiv.csproj|solutionrelative:pregovormasiv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F04890F-2E84-498D-97A2-6DD0E0F87EB5}|Find\\Find.csproj|c:\\users\\1212-13\\desktop\\ivo84\\workinglist\\find\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F04890F-2E84-498D-97A2-6DD0E0F87EB5}|Find\\Find.csproj|solutionrelative:find\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\MaxCount\\Program.cs",
+              "RelativeDocumentMoniker": "MaxCount\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\MaxCount\\Program.cs",
+              "RelativeToolTip": "MaxCount\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:22:37.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\Remove\\Program.cs",
+              "RelativeDocumentMoniker": "Remove\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\Remove\\Program.cs",
+              "RelativeToolTip": "Remove\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T06:35:17.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\Find\\Program.cs",
+              "RelativeDocumentMoniker": "Find\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\Find\\Program.cs",
+              "RelativeToolTip": "Find\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T07:35:49.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\PregovorSpisaci\\Program.cs",
+              "RelativeDocumentMoniker": "PregovorSpisaci\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\PregovorSpisaci\\Program.cs",
+              "RelativeToolTip": "PregovorSpisaci\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T07:35:57.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\PregovorMasiv\\Program.cs",
+              "RelativeDocumentMoniker": "PregovorMasiv\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\PregovorMasiv\\Program.cs",
+              "RelativeToolTip": "PregovorMasiv\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T06:38:10.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\workList\\Program.cs",
+              "RelativeDocumentMoniker": "workList\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\workList\\Program.cs",
+              "RelativeToolTip": "workList\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T06:44:08.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\InputOutput\\Program.cs",
+              "RelativeDocumentMoniker": "InputOutput\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-13\\Desktop\\Ivo84\\WorkingList\\InputOutput\\Program.cs",
+              "RelativeToolTip": "InputOutput\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:04:38.59Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

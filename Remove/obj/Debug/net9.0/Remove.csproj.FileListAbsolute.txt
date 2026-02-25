@@ -1,0 +1,14 @@
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\bin\Debug\net9.0\Remove.exe
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\bin\Debug\net9.0\Remove.deps.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\bin\Debug\net9.0\Remove.runtimeconfig.json
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\bin\Debug\net9.0\Remove.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\bin\Debug\net9.0\Remove.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.AssemblyInfoInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.AssemblyInfo.cs
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.csproj.CoreCompileInputs.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\refint\Remove.dll
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.pdb
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\Remove.genruntimeconfig.cache
+C:\Users\1212-13\Desktop\Ivo84\WorkingList\Remove\obj\Debug\net9.0\ref\Remove.dll
